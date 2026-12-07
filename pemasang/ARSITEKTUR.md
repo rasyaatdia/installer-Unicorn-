@@ -42,13 +42,12 @@ Repositori ini khusus untuk pemasang VieUnicorn 26. Paket `unicorn26` adalah pak
 
 ## Status prototipe 26.0.1
 
-Sudah tersedia dalam arsip sumber di `pemasang/rilis/VieUnicorn26-Pemasang-26.0.1.zip`:
+Prototipe lokal diuji melalui tujuh kelompok pengujian otomatis. Cakupannya meliputi:
 
 - Perintah `unicorn mulai`, `unicorn versi`, `unicorn status`, dan `unicorn bantuan`.
 - Pilihan bahasa antarmuka Indonesia, Jawa, Sunda, Minang, Betawi, dan English.
 - Deteksi OS, arsitektur, ABI Android, fitur CPU yang dikenali, inti, RAM, ruang penyimpanan, GPU jika terbaca, serta alat pemeriksa Vulkan/OpenCL/NVIDIA jika tersedia.
 - Pemilihan paket lewat `tautan.conf`, unduhan HTTPS, pemeriksaan SHA-256, mode simulasi, pemeriksaan jalur arsip, ekstraksi ke direktori sementara, dan manifest komponen.
-- Pengujian otomatis melalui `tools/uji-pemasang.sh`; 7 kelompok pengujian lokal lulus saat pengemasan.
 
 Belum siap untuk rilis produksi:
 

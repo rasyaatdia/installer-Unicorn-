@@ -4,19 +4,12 @@ Repositori ini khusus untuk pemasang dan bootstrap VieUnicorn 26. Implementasi b
 
 ## Prototipe 26.0.1
 
-Paket sumber lengkap tersedia di [pemasang/rilis/VieUnicorn26-Pemasang-26.0.1.zip](pemasang/rilis/VieUnicorn26-Pemasang-26.0.1.zip). Ekstrak arsip tersebut untuk memperoleh skrip pemasang, enam paket bahasa antarmuka, konfigurasi tautan, dokumentasi, dan pengujian.
+Prototipe pemasang telah dibuat dan diuji secara lokal. Paket ZIP hasil modifikasi tersedia sebagai lampiran terpisah dalam percakapan ini; arsip tersebut belum berhasil diterbitkan di GitHub, sehingga jangan mengunduh arsip dari folder rilis repositori.
 
-Uji setelah ekstraksi:
+Cakupan prototipe: perintah awal `unicorn mulai`, enam bahasa antarmuka, deteksi perangkat, pemilihan paket, unduhan HTTPS dengan pemeriksaan SHA-256, mode simulasi, pemeriksaan jalur arsip, dan manifest.
 
-```sh
-bash unicorn mulai --simulasi --simpan
-bash tools/uji-pemasang.sh
-```
+## Status rilis
 
-Perintah awal tetap `unicorn mulai`.
+Ini belum paket produksi. Tautan paket di `tautan.conf` masih placeholder. Katalog rilis bertanda tangan, pemulihan instalasi transaksional, paket `.deb`, repositori APT Termux, dan pengujian pada perangkat Android fisik belum tersedia. Karena itu, `pkg install unicorn26` belum dapat digunakan dari repositori ini.
 
-## Status
-
-Ini prototipe sumber, belum paket produksi. Tautan paket di `tautan.conf` masih placeholder. Paket `.deb`, repositori APT Termux, katalog rilis bertanda tangan, dan uji perangkat Android fisik belum tersedia. Karena itu, `pkg install unicorn26` belum dapat digunakan dari repositori ini.
-
-Lihat [rancangan arsitektur pemasang](pemasang/ARSITEKTUR.md) dan petunjuk lengkap di dalam ZIP.
+Lihat [rancangan arsitektur pemasang](pemasang/ARSITEKTUR.md).
